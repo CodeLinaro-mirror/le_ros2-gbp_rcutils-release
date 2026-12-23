@@ -1,3 +1,26 @@
+## rcutils (rolling) - 7.2.5-1
+
+The packages in the `rcutils` repository were released into the `rolling` distro by running `/usr/bin/bloom-release -r rolling -t rolling -y --no-web --override-release-repository-push-url https://github.com/ros2-gbp/rcutils-release.git rcutils` on `Wed, 23 Dec 2026 19:17:20 -0000`
+
+The `rcutils` package was released.
+
+Version of package(s) in repository `rcutils`:
+
+- upstream repository: https://github.com/ros2/rcutils.git
+- release repository: https://github.com/ros2-gbp/rcutils-release.git
+- rosdistro version: `7.2.4-1`
+- old version: `7.2.4-1`
+- new version: `7.2.5-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## rcutils (lyrical) - 7.1.5-1
 
 The packages in the `rcutils` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --non-interactive --no-web --ros-distro lyrical rcutils --override-release-repository-push-url https://github.com/ros2-gbp/rcutils-release.git` on `Thu, 10 Dec 2026 02:53:55 -0000`
